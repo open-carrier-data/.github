@@ -1,8 +1,8 @@
 # Open Carrier Data
 
-> **Early development.** Open Carrier Data is in early development. Data, formats, tools and apps change often, and values can be wrong or missing. Don't rely on it for anything important yet. Feedback and reports are welcome.
+> **Closed on 2026-12-31.** Open Carrier Data has ended. The data is an archive: nothing is updated or supported, and it should not be shipped in a ROM or an app. Its known faults are in the [README of the database](https://github.com/open-carrier-data/open-carrier-data/blob/main/README.md).
 
-A public database of carrier settings for open-source phone systems. It merges
+It was a public database of carrier settings for open-source phone systems. It merged
 public sources such as AOSP, LineageOS, GNOME's provider list, Apple's carrier
 bundles, Google Pixel settings, and Samsung firmware into neutral carrier
 profiles, records where every fact came from, and generates the Android files
@@ -12,7 +12,8 @@ a ROM can ship.
 
 - Database and docs: https://github.com/open-carrier-data/open-carrier-data
 - Website: https://open-carrier-data.github.io/
-- Report missing or wrong data: https://github.com/open-carrier-data/open-carrier-data/issues/new/choose
+- Use a part of it, or ask something: https://github.com/open-carrier-data/ocd-android/issues
+- Current settings from others: https://github.com/LineageOS/android_vendor_apn and https://carrierexplode.com/wiki/datasets
 - Latest snapshot index: https://raw.githubusercontent.com/open-carrier-data/open-carrier-data/main/generated/index.json
 
 <!-- status:start (tools/update_profile_status.py rewrites this block) -->
@@ -24,8 +25,7 @@ The oldest source check behind them is from 2026-07-14, and this snapshot
 should ship until 2027-01-10. No observation is verified on a phone yet.
 <!-- status:end -->
 
-The project has no external users yet. Read the limits in the public README
-before you ship the data.
+No external user of the data is known.
 
 ## License
 
